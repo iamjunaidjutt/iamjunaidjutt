@@ -28,7 +28,7 @@
   </p>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=00D2FF&center=true&vCenter=true&width=760&lines=Associate+Software+Engineer+%40+Devsinc+(Lahore%2C+Pakistan);Working+on+LawPractice.ai+(used+by+300%2B+US+law+firms);Backend+development+with+ASP.NET+Core%2C+Python%2C+Next.js+%26+LLMs;Open+to+full-time+backend+and+AI+roles+(Lahore+or+Remote)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=00D2FF&center=true&vCenter=true&width=820&lines=Associate+Software+Engineer+at+Devsinc+(Oct+2025+%E2%80%94+Jul+2026);LawPractice.ai+(serving+300%2B+US+law+firms);Distributed+Microservices%2C+Backend+Systems+%2C+Python+%2C+LLM+%26+RAG+Pipelines+%2C+NextJs;Open+to+full-time+backend+and+AI+roles+(Lahore+or+Remote)" alt="Typing SVG" />
   </p>
 
 </div>
@@ -39,8 +39,8 @@
 
 I build backend systems and web applications, with a focus on practical AI.
 
-- 💼 **Current role**: Associate Software Engineer (AI/ML) at **Devsinc** in Lahore. I work on **LawPractice.ai**, an AI platform used by more than 300 plaintiff law firms in the United States.
-- ⚙️ **What I do**: Most of my work is backend engineering with **ASP.NET Core, LLMs, and RAG**. On my main project, **LawPractice.ai**, we turn messy case files and 1,000+ page medical records into structured legal documents like demand letters—cutting prep time by about **70%**, speeding turnaround by **7x**, and reducing errors by **90%**. I also worked on **YCG**, a client compliance tool built with FastAPI and Claude to audit quality manuals against ISO standards,  while helping maintain our production document pipelines.
+- 💼 **Experience**: Associate Software Engineer (AI/ML) at **Devsinc** in Lahore (Oct 2025 — Jul 2026). I worked on **LawPractice.ai**, an AI platform used by more than 300 plaintiff law firms in the United States.
+- ⚙️ **What I built**: Backend engineering with **ASP.NET Core, distributed microservices, RabbitMQ, MassTransit, LLMs, and RAG**. On **LawPractice.ai**, we built asynchronous queues and pipelines turning messy case files and 1,000+ page medical records into structured legal documents—cutting prep time by about **70%**, speeding turnaround by **7x**, and reducing errors by **90%**. I also worked on **YCG**, an automated compliance auditor built with FastAPI and Claude to audit quality manuals against ISO standards, while maintaining production document ingestion pipelines.
 - 💻 **Background**: Started in frontend engineering as an intern at **Kryptomind** (Next.js, React, GSAP, and SSR performance tuning, taking one project's Lighthouse score from 55 to 90). Over time, I moved into full-stack and backend systems—leading a team of three on an emergency disaster recovery CRM with live GPS fleet tracking in Next.js and Firebase Cloud Firestore, and building my own projects with WebSockets, Prisma, and Supabase.
 - 🎓 **Education**: BS in Software Engineering from **FAST-NUCES**, Lahore (2021 – 2025).
 - 🤝 **Leadership**: Deputy Head of Marketing at **SOFTEC'23** (led ~40 students and raised over PKR 1,000,000 from sponsors, 25% above target), Operations Volunteer at **Future Fest'23**, and graduate of the **Aspire Leaders Program**.
