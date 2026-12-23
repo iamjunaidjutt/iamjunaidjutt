@@ -51,7 +51,7 @@ I build backend systems and web applications, with a focus on practical AI.
 
 | System | Origin | What it does | Tech & Evidence |
 | :--- | :--- | :--- | :--- |
-| **[LawPractice.ai](https://www.lawpractice.ai)** | Production · Devsinc | AI platform for 300+ US plaintiff law firms. Ingests case records and medical files up to 1,000+ pages to draft demand letters and legal summaries. | `ASP.NET Core`, `Azure OpenAI`, `RAG`, `MCP`, `Azure AI Search`, `RabbitMQ`<br/>- **Result**: Cut prep time by ~70%, 7x faster turnaround, ~90% fewer errors.<br/>- [📖 Case Study](https://iamjunaidjutt.vercel.app/lawpractice-ai) · [Live Platform](https://www.lawpractice.ai) |
+| **[LawPractice.ai](https://www.lawpractice.ai)** | Production · Devsinc | AI platform for 300+ US plaintiff law firms. Ingests case records and medical files up to 1,000+ pages to draft demand letters and legal summaries. | `ASP.NET Core`, `Microservices`, `Azure OpenAI`, `RAG`, `MCP`, `Azure AI Search`, `RabbitMQ`<br/>- **Result**: Cut prep time by ~70%, 7x faster turnaround, ~90% fewer errors.<br/>- [📖 Case Study](https://iamjunaidjutt.vercel.app/lawpractice-ai) · [Live Platform](https://www.lawpractice.ai) |
 | **YCG** | Project · Devsinc | Automated compliance auditor checking medical device Quality Manuals against ISO 13485:2016 standards. | `Python`, `FastAPI`, `Claude API`, `Streamlit`, `JSON Schema`<br/>- Built a two-stage prompt pipeline to extract clauses from 100+ page manuals and evaluate compliance against an external JSON standards registry.<br/>- [📖 Case Study](https://iamjunaidjutt.vercel.app/ycg-platform) |
 | **[Juno](https://github.com/iamjunaidjutt/iamjunaidjutt-portfolio)** | AI Agent · RAG | Autonomous AI portfolio assistant streaming SSE answers via Gemini 3 with tool calling. | `Next.js 14`, `TypeScript`, `Agentic RAG`, `Gemini 3.1 & 3.5`, `Cal.com API v2`, `In-Memory Vectors`, `SSE`, `Upstash Redis`<br/>- In-memory vector search over 13 case studies & 61 repos (< 0.2ms), live 1:1 call booking via Cal.com, and circuit-breaker model fallback with Redis rate limits.<br/>- [📖 Case Study](https://iamjunaidjutt.vercel.app/juno-ai) · [Live Assistant](https://iamjunaidjutt.vercel.app/chat) |
 | **[Gold Investment Assistant](https://github.com/iamjunaidjutt/gold-investment-assistant)** | AI & Speech | Voice-enabled precious metals calculator and market estimations advisor deployed live on Hugging Face Spaces. | `Python`, `Gradio`, `Google Gemini`, `Groq Whisper`, `OpenAI SDK`<br/>- Sub-400ms voice input via Groq Whisper (`whisper-large-v3`) paired with a Python math engine across tolas, grams, and 14K–24K.<br/>- [📖 Case Study](https://iamjunaidjutt.vercel.app/gold-investment-system) · [Live Space](https://huggingface.co/spaces/junaid48/gold-investment-assistant) · [GitHub Repo](https://github.com/iamjunaidjutt/gold-investment-assistant) |
@@ -67,7 +67,7 @@ I build backend systems and web applications, with a focus on practical AI.
 
 ### 🧰 Tech Stack
 
-**Production Used**     :: ASP.NET Core, C#, Azure, LLMs, RAG, MCP, RabbitMQ, Next.js, React, TypeScript, Python, FastAPI, Claude API, Streamlit <br/>
+**Production Used**     :: ASP.NET Core, C#, Azure, LLMs, RAG, MCP, Prompt Engineering, RabbitMQ, Next.js, React, TypeScript, Python, FastAPI, Claude API, Streamlit <br/>
 **Hands-on & Projects** :: Node.js, Express, AWS, Socket.IO, Prisma ORM, MongoDB, MySQL, Supabase, Firebase, Flask, TensorFlow, Redis, Django, Kubernetes, Terraform, LangGraph, CrewAI, AutoGen, LiveKit
 
 <br/>
@@ -81,6 +81,7 @@ I build backend systems and web applications, with a focus on practical AI.
       <img src="https://img.shields.io/badge/Agentic_AI-6E56CF?style=flat-square" />
       <img src="https://img.shields.io/badge/Vector_Search-6E56CF?style=flat-square" />
       <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" />
+      <img src="https://img.shields.io/badge/Prompt_Engineering-6E56CF?style=flat-square" />
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
       <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" />
       <img src="https://img.shields.io/badge/AutoGen-0078D4?style=flat-square" />
